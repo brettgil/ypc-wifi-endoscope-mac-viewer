@@ -1,4 +1,10 @@
-# Endoscope Viewer for macOS
+# YPC WiFi Endoscope Viewer for Mac
+
+**Landed here because your WiFi endoscope's app no longer works?** This is a free native macOS app for cheap
+WiFi endoscopes / borescopes / inspection cameras whose companion app was **"moqo view"** (Android, `com.xbcmmoqo2`)
+and that broadcast a WiFi network named **`YPC_xxxxxx`**. They're sold under brands such as **Dr.meter**,
+**KERUI**, **Inskam** and many unbranded listings (often "YPC99"). Apps like Mo-View, WiFi View or WiFi iSee
+showed only a black screen for us. This app shows live video.
 
 A small native Mac app that shows live video from cheap "YPC_xxxxxx" WiFi endoscopes / borescopes, so you don't need the phone app.
 
